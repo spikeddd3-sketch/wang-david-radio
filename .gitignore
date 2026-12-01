@@ -1,0 +1,10 @@
+*.mp3
+*.wav
+*.pcm
+*.raw
+*.dll
+*.exe
+thumb.png
+Probe.cs
+MicCheck.cs
+Encode.ps1
